@@ -6,6 +6,10 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## Unreleased
 
+## 0.23.2 (2026-11-30)
+
+- Pin the Python launcher to aislop 0.23.2 on npm.
+
 ## 0.23.1 (2026-11-29)
 
 - Update the Python launcher to use aislop 0.23.1 from npm.
