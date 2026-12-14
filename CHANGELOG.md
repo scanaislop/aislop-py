@@ -6,6 +6,10 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## Unreleased
 
+## 0.24.2 (2026-12-14)
+
+- Pin the Python launcher to aislop 0.24.2 on npm. Python fixes now respect scan exclusions.
+
 ## 0.24.1 (2026-12-09)
 
 - Pin the Python launcher to aislop 0.24.1 on npm.
