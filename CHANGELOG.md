@@ -6,6 +6,11 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## Unreleased
 
+## 0.24.3 (2026-12-16)
+
+- Pin the launcher to aislop 0.24.3 on npm. Reduce false positives for framework-provided globals and imports while keeping checks for misspelled names and undeclared packages.
+- Use the same formatter version across fresh installations.
+
 ## 0.24.2 (2026-12-14)
 
 - Pin the Python launcher to aislop 0.24.2 on npm. Python fixes now respect scan exclusions.
