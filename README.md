@@ -14,6 +14,8 @@ Scala support is in beta. Coverage and accuracy are still being refined; Scala 3
 
 ## Install
 
+For a one-off check with Node.js 20+ and npm available, run `uvx --from aislop aislop scan`. For a persistent install, use pipx below.
+
 Use `pipx` for a global, isolated, Python-managed CLI install:
 
 ```sh
