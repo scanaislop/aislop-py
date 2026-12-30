@@ -6,6 +6,10 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## Unreleased
 
+## 0.26.0 (2026-12-30)
+
+- Pin the launcher to aislop 0.26.0 for fewer Python false positives and safer automatic fixes.
+
 ## 0.25.1 (2026-12-19)
 
 - Pin the launcher to aislop 0.25.1 for more reliable Rust linting and Java tool installation.
